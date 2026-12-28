@@ -46,25 +46,33 @@ const projects: {
 const timelineData = [
   {
     title: 'Software Developer',
-    company: 'Aderas',
-    date: 'June 2025 – Present',
+    company: 'Booz Allen Hamilton',
+    location: 'Dahlgren, VA',
+    date: 'November 2026 – Present',
     description: [
-      'Developing AI-powered data analysis platforms on AWS and Azure for government clients, integrating Salesforce and SharePoint pipelines to improve data interoperability.',
-      'Containerized Azure Functions using Docker and applied DevSecOps scanning practices to harden images.',
-      'Implemented real-time streaming within AI workflows to reduce latency.',
+      'Produced a research document comparing ArcGIS web-based options for the client, including a recommended timeline for converting the current legacy setup.',
+      'Studied AWS, Docker, C#, and Python while working toward the CompTIA Security+ certification.',
     ],
   },
   {
-    title: 'Part-time Associate Software Engineer',
-    company: 'VAE, Inc.',
-    date: 'June 2024 – May 2025',
-    // bullet points, new lines should be there
+    title: 'Software Engineer',
+    company: 'Aderas',
+    location: 'Reston, VA',
+    date: 'June 2025 – November 2026',
     description: [
-      'Built a full-stack network device discovery/reporting tool for DoD deployment using Angular/TypeScript and C#/.NET.',
-      'Containerized services with Docker and enforced DISA APL compliance through .NET code analyzers.',
-      'Built Cypress regression tests and simulated 400+ device networks in PostgreSQL for vulnerability analysis.',
+      'Developed and deployed LLM-powered AI assistants for DoD customers on AWS and Azure, integrating Salesforce and SharePoint into secure RAG pipelines for government-compliant enterprise knowledge retrieval.',
+      'Enhanced production AI systems by improving chatbot retrieval accuracy and response quality, implementing real-time streamed responses to reduce latency, and containerizing Azure Functions with Docker using DevSecOps image scanning practices.',
     ],
-    },
+  },
+  {
+    title: 'Associate Software Engineer',
+    company: 'VAE, Inc.',
+    location: 'Springfield, VA',
+    date: 'June 2024 – May 2025',
+    description: [
+      'Built a full-stack network device discovery and reporting tool for DoD deployment using Angular/TypeScript and C#/.NET, integrated REST APIs, and containerized services with Docker; enforced DISA APL compliance via .NET code analyzers.',
+    ],
+  },
 ]
 const skillTags = [
   { name: 'Python', category: 'lang' },
@@ -248,7 +256,7 @@ function App() {
           <div className="currently-badge">
             <span className="blink-dot"></span>
             <span className="currently-badge-label">currently...</span>
-            <span className="currently-badge-role">Software Developer at Aderas</span>
+            <span className="currently-badge-role">Software Developer at Booz Allen Hamilton</span>
           </div>
         </div>
         <div className="grid-layout">
@@ -285,7 +293,7 @@ function App() {
             {timelineData.map((entry, i) => (
               <div key={i} className="timeline-entry">
                 <h3>{entry.title} — {entry.company}</h3>
-                <div className="timeline-date">{entry.date}</div>
+                <div className="timeline-date">{entry.location} &nbsp;·&nbsp; {entry.date}</div>
                 <ul className="timeline-description">
                   {entry.description.map((d, j) => (
                     <li key={j}>{d}</li>
